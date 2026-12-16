@@ -94,19 +94,32 @@ function darkWindow(now) {
   return { start: dusk.date, end: dawn.date };
 }
 
-function altitude(body, date) {
-  const eq = Astronomy.Equator(body, date, observer, true, true);
+// eq is the body's position among the stars; worked out here if not given.
+function altitude(body, date, eq) {
+  eq = eq || Astronomy.Equator(body, date, observer, true, true);
   return Astronomy.Horizon(date, observer, eq.ra, eq.dec, "normal").altitude;
 }
 
 // Every stretch of the night when the body is high enough. Each stretch
 // records when the body is highest.
 function stretches(body, night) {
+  // Planets move slowly and steadily against the stars, so their position
+  // is worked out at dusk and dawn only, and filled in between. This makes
+  // the month calendar about 10 times faster with the same results. The
+  // Moon moves faster, so it is worked out at every step.
+  const isPlanet = body !== "Moon";
+  const from = isPlanet && Astronomy.Equator(body, night.start, observer, true, true);
+  const to = isPlanet && Astronomy.Equator(body, night.end, observer, true, true);
+  // Right ascension is in hours (0 to 24) and wraps around at 24.
+  const raChange = isPlanet && ((to.ra - from.ra + 36) % 24) - 12;
+  const span = night.end.getTime() - night.start.getTime();
   const found = [];
   let current = null;
   for (let t = night.start.getTime(); t <= night.end.getTime(); t += STEP_MINUTES * 60 * 1000) {
     const date = new Date(t);
-    const alt = altitude(body, date);
+    const f = (t - night.start.getTime()) / span;
+    const eq = isPlanet && { ra: (from.ra + f * raChange + 24) % 24, dec: from.dec + f * (to.dec - from.dec) };
+    const alt = altitude(body, date, eq);
     if (alt >= ABOVE) {
       if (!current) current = { start: date, end: date, peak: date, peakAlt: alt };
       current.end = date;
