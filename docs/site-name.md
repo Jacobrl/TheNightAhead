@@ -1,8 +1,12 @@
 # Site name: The Night Ahead
 
-The website is called **The Night Ahead**. The project and the GitHub repo keep the name **SkyVote**.
+The website is called **The Night Ahead**. The project keeps the name **SkyVote**.
 
 Decided 2026-12-16.
+
+## Repo and web address
+
+A GitHub Pages address is always the account name plus the repo name, so the repo was renamed from SkyVote to **TheNightAhead** before launch. The site's address is `jacobrl.github.io/TheNightAhead`, which matches the site's name. Renaming before launch meant no published link broke, and GitHub redirects the old repo links. A custom domain would have kept the repo name, but it costs money, and this project stays free. SkyVote stays the project name in the README title and in posts on LinkedIn and Instagram.
 
 ## Why the name changed
 
