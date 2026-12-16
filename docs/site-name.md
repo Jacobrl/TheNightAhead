@@ -29,7 +29,13 @@ So the site got a name that says what it does, and SkyVote stays as the name of 
 - **Fewer legal risks.** Ideas aren't protected, but names are. A name like another product's, used for the same purpose, can confuse people and lead to a trademark complaint. A unique name avoids that.
 - **Easier to find and remember.** A common name gets lost among the many "Sky Tonight"-style apps in search results.
 - **It fits the site.** The page shows the night as a timeline from dusk to dawn, plus what's coming up, such as the next full Moon.
-- **The tagline does the explaining.** "The Night Ahead" is less obvious than "Look Up Tonight", so a tagline will say what the site does.
+- **The tagline does the explaining.** "The Night Ahead" is less obvious than "Look Up Tonight", so a tagline says what the site does.
+
+## Tagline
+
+> The planets are out tonight. Here's when to catch them.
+
+"The night ahead" could be read as tomorrow night, especially after midnight, but the site shows tonight. The tagline sits right under the name and says "tonight", so visitors know straight away which night they're looking at. Putting "tonight" in the tagline rather than the name keeps the name away from the many "Tonight" apps. The tagline is also where the site gets its playful tone.
 
 ## Still to check
 

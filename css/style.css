@@ -1,4 +1,4 @@
-/* SkyVote: Tonight over Seattle */
+/* The Night Ahead (SkyVote project): Tonight over Seattle */
 
 :root {
   --night: #0e1430;
@@ -65,6 +65,12 @@ header {
   margin: 0;
   font-family: var(--serif);
   font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.tagline {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
   color: var(--muted);
 }
 
