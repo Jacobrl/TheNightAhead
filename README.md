@@ -17,6 +17,7 @@ Each month I post the same poll on LinkedIn and Instagram, add up the votes from
 ## Roadmap
 
 - **Phase one: full moons**, with names, stories and a countdown.
+- **Phase two: planets you can see tonight**, the first community vote winner, with the best time to look and a cloud forecast.
 - **After that:** the community votes on what's next. Early candidates are meteor showers, eclipses and an AI sky guide.
 
 ## Privacy
