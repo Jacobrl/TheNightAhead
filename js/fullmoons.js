@@ -68,9 +68,8 @@ function renderFullMoons(now) {
   list.innerHTML = moons.map((moon) => {
     const state = next && moon.date.getTime() === next.getTime() ? "is-next" : moon.date < now ? "is-past" : "";
     return `<li class="${state}"><button type="button" aria-pressed="false">
-      <span class="fm-date">${formatShortDate(moon.date)}</span>
+      <span class="fm-date">${formatShortDate(moon.date)}${state === "is-next" ? ' <span class="fm-next">Next</span>' : ""}</span>
       <span class="fm-name">${moon.name}</span>
-      ${state === "is-next" ? '<span class="visually-hidden">(next)</span>' : ""}
     </button></li>`;
   }).join("");
   list.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => showStory(i)));

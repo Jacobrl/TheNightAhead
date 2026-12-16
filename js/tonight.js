@@ -52,9 +52,8 @@ function renderTonight(now) {
   const up = planets.filter((p) => p.up);
   up.sort((a, b) =>
     (a.nakedEye ? 0 : 1) - (b.nakedEye ? 0 : 1) || a.stretches[0].start - b.stretches[0].start);
-  const moonRow = moonStretches.length
-    ? [{ name: "Moon", nakedEye: true, stretches: moonStretches, hours: null, isMoon: true }]
-    : [];
+  // The Moon always gets a row, so visitors can see it was checked.
+  const moonRow = [{ name: "Moon", nakedEye: true, stretches: moonStretches, hours: null, isMoon: true }];
   const ordered = [...up.filter((p) => p.nakedEye), ...moonRow, ...up.filter((p) => !p.nakedEye)];
 
   rows.innerHTML = ordered.map((body) => {
@@ -69,6 +68,8 @@ function renderTonight(now) {
       best = `<span class="best" style="left:${x0}%;width:${x1 - x0}%"></span>`;
       const place = x0 > 70 ? `right:${100 - x1}%` : `left:${x0}%`;
       label = `<span class="best-label" style="${place}">Best ${bestTimeText(body.hours)}</span>`;
+    } else if (body.isMoon && !body.stretches.length) {
+      label = `<span class="best-label low-label" style="left:0">Too low to see after dark tonight</span>`;
     } else if (!body.isMoon) {
       label = `<span class="best-label" style="left:${pct(body.stretches[0].start)}%">Only briefly</span>`;
     }
@@ -78,7 +79,7 @@ function renderTonight(now) {
       <span class="row-name">${body.name}${note}</span>
       <span class="track">
         ${bars}${best}${label}
-        <span class="visually-hidden">Up from ${upText}.</span>
+        ${upText ? `<span class="visually-hidden">Up from ${upText}.</span>` : ""}
       </span>
     </li>`;
   }).join("");

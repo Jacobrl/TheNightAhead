@@ -103,16 +103,16 @@ h1 {
 }
 
 .band-sky {
-  height: 0.5rem;
+  height: 1.25rem;
   border-radius: 1rem;
-  background: linear-gradient(90deg, var(--twilight) 0%, var(--night-raised) 12%, var(--night-raised) 88%, var(--twilight) 100%);
+  background: linear-gradient(90deg, var(--twilight) 0%, var(--line) 12%, var(--line) 88%, var(--twilight) 100%);
 }
 
 .ends {
   display: flex;
   justify-content: space-between;
   margin-top: 0.4rem;
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   color: var(--muted);
 }
 
@@ -198,6 +198,10 @@ h1 {
   --c: var(--moon);
 }
 
+.low-label {
+  color: var(--muted);
+}
+
 .hours {
   position: relative;
   height: 1.25rem;
@@ -270,8 +274,8 @@ details.tips p {
   list-style: none;
   margin: 0 0 1rem;
   padding: 0;
-  font-size: 0.85rem;
-  color: var(--muted);
+  font-size: 1rem;
+  color: var(--text);
 }
 
 .legend li::before,
@@ -284,9 +288,9 @@ details.tips p {
 }
 
 .legend li::before {
-  width: 0.6rem;
-  height: 0.6rem;
-  margin-right: 0.35rem;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-right: 0.4rem;
 }
 
 table {
@@ -630,8 +634,16 @@ footer p {
   opacity: 0.55;
 }
 
-.fm-list li.is-next button {
-  border-color: var(--moon);
+.fm-next {
+  margin-left: 0.3rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--moon);
+  color: var(--night);
+  font-family: system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  vertical-align: 0.15em;
 }
 
 .next-name {
