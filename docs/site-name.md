@@ -1,0 +1,50 @@
+# Site name: The Night Ahead
+
+The website is called **The Night Ahead**. The project and the GitHub repo keep the name **SkyVote**.
+
+Decided 2026-12-16.
+
+## Why the name changed
+
+In two design reviews on 2026-12-11, reviewers said the name "SkyVote" could confuse visitors. The site reads as a guide to the planets and the Moon, not as a voting platform. Voting shapes what gets built next, but it happens on LinkedIn and Instagram, not on the site. A visitor who sees "SkyVote" expects to vote, and finds something else.
+
+So the site got a name that says what it does, and SkyVote stays as the name of the project behind it.
+
+## How we found a unique name
+
+1. **Brainstorm.** We listed names that say what the site does in plain words: what's in the sky tonight, when to look, and full Moons.
+2. **Clear or playful?** We chose clear. A recruiter or visitor spends a few seconds on a link, and a name that explains itself shows product thinking. The playfulness goes in the tagline and the wording on the page instead.
+3. **Ruled out known names.** We dropped names already used by well-known stargazing products, such as Sky Tonight, Sky Guide, Night Sky, Star Walk and SkySafari, and the organisation DarkSky International.
+4. **Searched for conflicts.** Our first choice, "Look Up Tonight", turned out to be taken. An iOS app called LookUpTonight, released in June 2026, does almost the same thing. "Clear Night" was also taken, and "When to Look Up" is another app's tagline. We searched four new names on the web and in the app stores:
+
+| Name | Exact match found? | Risk |
+|---|---|---|
+| The Night Ahead | No | Low. No stargazing product uses these words. |
+| Tonight Up There | No | Medium. "Tonight" is already used by Sky Tonight, LookUpTonight and Sky & Telescope's "Tonight's Sky". |
+| Moon & Planet Times | No | Medium. Very generic, close to apps such as "Suntime: Sun Moon and Planets". |
+| Planets & Moon Tonight | No | High. Almost the same as "Sky Tonight" and "Tonight's Sky". |
+
+## Why this name and not a common one
+
+- **Fewer legal risks.** Ideas aren't protected, but names are. A name like another product's, used for the same purpose, can confuse people and lead to a trademark complaint. A unique name avoids that.
+- **Easier to find and remember.** A common name gets lost among the many "Sky Tonight"-style apps in search results.
+- **It fits the site.** The page shows the night as a timeline from dusk to dawn, plus what's coming up, such as the next full Moon.
+- **The tagline does the explaining.** "The Night Ahead" is less obvious than "Look Up Tonight", so a tagline will say what the site does.
+
+## Still to check
+
+These were web and app store searches only. Before launch:
+
+- [ ] Search the USPTO trademark database (tmsearch.uspto.gov) for "The Night Ahead".
+- [ ] Check that a domain name and social media handles are available, if wanted.
+
+This is not legal advice. If the site ever charges money or shows ads, a lawyer should review the name first.
+
+## Sources
+
+- [LookUpTonight on the App Store](https://apps.apple.com/app/id6774391639)
+- [ClearNight listing on mwm.ai](https://mwm.ai/apps/clearnight/6788958981)
+- [Starglow: Stargazing Forecast](https://apps.apple.com/app/id6503630552)
+- [Sky Tonight](https://apps.apple.com/app/id1570594940)
+- [Tonight's Sky, astronomy.com](https://www.astronomy.com/?p=45845)
+- [Suntime: Sun Moon and Planets](https://apps.apple.com/app/id1499018429)

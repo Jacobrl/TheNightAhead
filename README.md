@@ -2,6 +2,10 @@
 
 A community-built astronomy calendar, starting with full moons.
 
+## Site name
+
+The website is called **The Night Ahead**. SkyVote is the name of the project. Reviewers found that "SkyVote" made visitors expect to vote on the site, so the site got a clear name that isn't used by any other stargazing app. [Why and how we chose it](docs/site-name.md).
+
 ## Why
 
 A passion project I'm building in public to learn what it takes to own a product end to end, shaped by what the community votes for.

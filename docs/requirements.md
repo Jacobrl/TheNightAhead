@@ -2,6 +2,8 @@
 
 What the first version of SkyVote must do. Phase one covers full moons only.
 
+**Site name:** visitors see the site as **The Night Ahead**. SkyVote stays the project name. See [docs/site-name.md](site-name.md).
+
 ## Audience
 
 - **Site visitors:** friends and curious stargazers. Plain language, no jargon in the main text. Technical terms belong in a "learn more" section, if anywhere.
