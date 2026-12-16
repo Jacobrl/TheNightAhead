@@ -80,7 +80,8 @@ function formatTime(date) {
 
 // A night runs from when the evening sky gets dark enough until the
 // morning sky gets too light. After midnight, "tonight" still means the
-// night that started yesterday evening.
+// night that started yesterday evening. Once it is light again, "tonight"
+// means the coming night.
 function darkWindow(now) {
   const hour = seattleParts(now).hour;
   const hoursSinceNoon = hour >= 12 ? hour - 12 : hour + 12;
@@ -89,6 +90,7 @@ function darkWindow(now) {
   const dusk = Astronomy.SearchAltitude("Sun", observer, -1, noon, 1, SUN_BELOW);
   const dawn = dusk && Astronomy.SearchAltitude("Sun", observer, +1, dusk, 1, SUN_BELOW);
   if (!dusk || !dawn) return null;
+  if (dawn.date < now) return darkWindow(new Date(noon.getTime() + 24 * HOUR));
   return { start: dusk.date, end: dawn.date };
 }
 

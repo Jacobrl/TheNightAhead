@@ -28,7 +28,9 @@ const EXPLANATIONS = {
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 function buildMonth(now) {
-  const today = seattleParts(now);
+  // "Today" is the day tonight's dark sky starts, so after midnight it
+  // matches the Tonight view.
+  const today = seattleParts((darkWindow(now) || { start: now }).start);
   const { year, month } = today;
   const monthName = new Date(Date.UTC(year, month - 1, 15)).toLocaleDateString("en-US", { month: "long", timeZone: "UTC" });
   const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
