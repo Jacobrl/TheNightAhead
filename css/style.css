@@ -638,6 +638,10 @@ footer p {
   background: var(--twilight);
 }
 
+.fm-list button[aria-pressed="true"] .fm-name {
+  color: var(--text);
+}
+
 .fm-date {
   font-family: var(--serif);
   font-size: 1.05rem;
@@ -649,7 +653,7 @@ footer p {
 }
 
 .fm-list li.is-past button {
-  opacity: 0.55;
+  opacity: 0.8; /* 0.8 keeps the Moon names above 4.5:1 contrast (WCAG AA) */
 }
 
 .fm-next {
