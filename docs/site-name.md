@@ -45,7 +45,7 @@ So the site got a name that says what it does, and SkyVote stays as the name of 
 
 These were web and app store searches only. Before launch:
 
-- [ ] Search the USPTO trademark database (tmsearch.uspto.gov) for "The Night Ahead".
+- [x] Search the USPTO trademark database (tmsearch.uspto.gov) for "The Night Ahead". Done by Jacob on 2026-12-16: no conflict found.
 - [ ] Check that a domain name and social media handles are available, if wanted.
 
 This is not legal advice. If the site ever charges money or shows ads, a lawyer should review the name first.
