@@ -221,6 +221,18 @@ h1 {
   color: var(--muted);
 }
 
+.how-it-works {
+  max-width: 44rem;
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.how-it-works strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 details.tips {
   margin-top: 1.75rem;
   padding-top: 1rem;
